@@ -1,4 +1,4 @@
-listadmin3 (0.1-1+ax4) UNRELEASED; urgency=medium
+listadmin3 (0.1-1+ax4) unstable; urgency=medium
 
   * Set the prefix to /usr for Debian packages.
   * Rebase my "alex" branch onto current upstream:
@@ -10,7 +10,7 @@ listadmin3 (0.1-1+ax4) UNRELEASED; urgency=medium
       Check if we've managed to login correctly
       Subscriptions: Don't try to validate the localized page title
 
- -- Alexander Barton <alex@barton.de>  Mon, 25 Nov 2024 15:56:39 +0100
+ -- Alexander Barton <alex@barton.de>  Wed, 02 Dec 2026 23:18:35 +0100
 
 listadmin3 (0.1-1+ax3) unstable; urgency=medium
 
