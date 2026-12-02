@@ -1,5 +1,6 @@
 listadmin3 (0.1-1+ax4) UNRELEASED; urgency=medium
 
+  * Set the prefix to /usr for Debian packages.
   * Rebase my "alex" branch onto current upstream:
     - origin/main:
       Add support for multiple list hosts in the configuration

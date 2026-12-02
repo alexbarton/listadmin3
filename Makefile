@@ -2,7 +2,7 @@ SHELL = /bin/sh
 # a BSD or GNU style install is required, e.g., /usr/ucb/install on Solaris
 INSTALL = install
 
-PREFIX = /usr/local
+PREFIX ?= /usr/local
 prefix = $(PREFIX)
 bindir = $(prefix)/bin
 mandir = $(prefix)/share/man
